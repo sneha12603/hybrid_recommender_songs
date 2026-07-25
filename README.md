@@ -53,6 +53,4 @@ streamlit run app.py
 
 Make sure `hybrid_recommender_artifacts.joblib` is in the same folder as `app.py` — generate it by running `transformed_filtered.ipynb` in Colab.
 
-## Acknowledgements
 
-Architecture inspired by [Himanshu-1703/spotify-hybrid-recommender-system](https://github.com/Himanshu-1703/spotify-hybrid-recommender-system), adapted to run entirely in Colab notebooks.
